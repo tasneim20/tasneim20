@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Tasneem Khlifat 👋
+# Hi, I'm Tasneem Khliafat 👋
 
 ### Computer Engineer | Software Developer
 
