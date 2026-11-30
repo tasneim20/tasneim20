@@ -117,9 +117,9 @@ A backend application focused on order management, customers, products, and orde
 
 <div align="center">
 
-📧 Email: YOUR_EMAIL
+📧 Email: tkhli896@gmail.com
 
-💼 LinkedIn: YOUR_LINKEDIN_URL
+💼 LinkedIn: 
 
 🐙 GitHub: [@tasneim20](https://github.com/tasneim20)
 
