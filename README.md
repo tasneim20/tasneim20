@@ -1,132 +1,189 @@
 
 <div align="center">
 
-# Hi, I'm Tasneem Khliafat 👋
+# Tasneem Khlifat
 
 ### Computer Engineer | Software Developer
 
-Building applications, designing user experiences, and exploring new technologies.
+<p>
+Building digital experiences through design & code.
+</p>
+
+<a href="https://www.linkedin.com/in/tasneim-khlifat">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-DBA3B4?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:tkhli896@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-C9A6B8?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## ABOUT ME
+
+</div>
+
+Computer Engineer passionate about software development, UI/UX design, and building modern web applications.
+
+I enjoy turning ideas into functional, user-friendly digital experiences. My interests span frontend development, backend technologies, software quality assurance, and data analytics.
+
+- Software Development
+- Frontend Engineering
+- UI/UX Design
+- Quality Assurance & Automation
+- Data Analytics
+
+---
+
+<div align="center">
+
+## TECH STACK
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=angular,react,next,ts,js,html,css,tailwind" />
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" />
+
+### Database & Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,supabase,git,github,postman,figma" />
+
+### Testing & Data
+
+<img src="https://skillicons.dev/icons?i=selenium,python" />
+
+</div>
+
+---
+
+<div align="center">
+
+## SELECTED PROJECTS
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏡 Baity</h3>
+
+<strong>Real Estate Platform</strong>
+
+A real estate platform designed to simplify property discovery, browsing, and listing management.
+
+<br/><br/>
+
+<a href="https://baity-project-jkrsde0fm-tasneim20s-projects.vercel.app">
+View Live Project ↗
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🏗️ BuildTrack</h3>
+
+<strong>Construction Management System</strong>
+
+A construction management project focused on organized workflows and user-friendly interfaces.
+
+<br/><br/>
+
+<a href="https://www.figma.com/design/Oh7V2t9lpY34H6BDLT0nfA/BuildTrack?node-id=0-1&t=kGCkb5EM2O5mh63R-1">
+UI/UX Design — In Progress ↗
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>☕ E-Commerce Backend</h3>
+
+<strong>Backend Development</strong>
+
+Order management, customers, products, order items, and REST API development.
+
+<br/><br/>
+
+Java · Spring Boot · MySQL
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🧪 QA & Automation</h3>
+
+<strong>Software Quality Assurance</strong>
+
+Manual testing, test case design, automation testing, and mobile testing.
+
+<br/><br/>
+
+Selenium · Appium · Postman
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## UI/UX DESIGN
+
+Designing clean, intuitive, and user-centered digital experiences.
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github)](https://github.com/tasneim20)
+### BuildTrack — UI Design
+
+<a href="https://www.figma.com/design/Oh7V2t9lpY34H6BDLT0nfA/BuildTrack?node-id=0-1&t=kGCkb5EM2O5mh63R-1">
+
+<img src="https://img.shields.io/badge/VIEW_BUILTRACK_DESIGN-Figma-C9A6B8?style=for-the-badge&logo=figma&logoColor=white" />
+
+</a>
+
+<br/>
+
+<sub>Design currently in progress.</sub>
 
 </div>
 
 ---
 
-## 👩🏻‍💻 About Me
-
-I'm a Computer Engineer interested in software development, frontend engineering, UI/UX design, and software testing.
-
-I enjoy turning ideas into functional applications, building responsive user interfaces, and creating clean and user-friendly digital experiences.
-
-- 💻 Interested in Frontend & Software Development
-- 🎨 Passionate about UI/UX Design
-- 🧪 Exploring Software Testing & Automation
-- 🌱 Continuously learning and improving my technical skills
-- 📍 Amman, Jordan
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend Development
-<p>
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
-
-### Backend Development
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
-</p>
-
-### Database
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
-</p>
-
-### QA & Automation
-<p>
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-<img src="https://img.shields.io/badge/Appium-EE3767?style=for-the-badge&logo=appium&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
-
-### Data & Tools
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🏡 Baity — Real Estate Platform
-A real estate platform designed to simplify property browsing, searching, and management through a user-friendly experience.
-
-**Technologies:** React · UI/UX · Web Development
-
----
-
-### 🏗️ BuildTrack
-A project focused on building a structured web application with reusable components and organized frontend architecture.
-
-**Technologies:** Angular · TypeScript
-
----
-
-### 🛒 E-Commerce Backend
-A backend application focused on order management, customers, products, and order items using structured REST APIs.
-
-**Technologies:** Java · Spring Boot · MySQL · REST API
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tasneim20&show_icons=true&theme=tokyonight&hide_border=true)
+## GITHUB ACTIVITY
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tasneim20&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=tasneim20&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D9A3B3&icon_color=D9A3B3&text_color=E6EDF3" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tasneim20&layout=compact&hide_border=true&bg_color=0D1117&title_color=D9A3B3&text_color=E6EDF3" width="40%" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
-
 <div align="center">
 
-📧 Email: tkhli896@gmail.com
+## LET'S CONNECT
 
-💼 LinkedIn: 
+<a href="mailto:tkhli896@gmail.com">Email</a>
+&nbsp; • &nbsp;
+<a href="https://www.linkedin.com/in/tasneim-khlifat">LinkedIn</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/tasneim20">GitHub</a>
 
-🐙 GitHub: [@tasneim20](https://github.com/tasneim20)
+<br/><br/>
 
-</div>
-
-<div align="center">
-
-### Thanks for visiting my profile! ✨
+<sub>Designed with passion, built with curiosity. ✨</sub>
 
 </div>
