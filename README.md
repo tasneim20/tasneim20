@@ -33,6 +33,7 @@ Python · Power BI · Excel
 
 ---
 
+
 ## Selected Projects
 
 <div align="center">
@@ -40,12 +41,20 @@ Python · Power BI · Excel
 <a href="https://baity-project-jkrsde0fm-tasneim20s-projects.vercel.app"><img src="tasneim_profile_assets/baity.svg" width="100%" alt="Baity project card"/></a>
 <br/>
 <a href="https://www.figma.com/design/Oh7V2t9lpY34H6BDLT0nfA/BuildTrack?node-id=0-1&t=kGCkb5EM2O5mh63R-1"><img src="tasneim_profile_assets/buildtrack.svg" width="100%" alt="BuildTrack project card"/></a>
+
+**BuildTrack Links**
+
+<a href="https://github.com/tasneim20/BuildTrakProject">Frontend</a> ·
+<a href="https://github.com/tasneim20/BuildTrakBakEnd">Backend</a> ·
+<a href="https://www.figma.com/design/Oh7V2t9lpY34H6BDLT0nfA/BuildTrack?node-id=0-1&t=kGCkb5EM2O5mh63R-1">Figma Design</a>
+
 <br/>
 <img src="tasneim_profile_assets/ecommerce.svg" width="100%" alt="E-commerce backend project card"/>
 <br/>
 <img src="tasneim_profile_assets/qa.svg" width="100%" alt="Quality assurance project card"/>
 
 </div>
+
 
 ---
 
