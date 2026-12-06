@@ -7,15 +7,11 @@
         fill="#fffafd" stroke="#f0d5e2" stroke-width="2"/>
 
   <circle cx="70" cy="65" r="36" fill="#f9e8f0"/>
-
   <text x="70" y="77" text-anchor="middle"
-        font-family="Arial,sans-serif" font-size="34"
-        fill="#b56b90">⌘</text>
+        font-family="Arial,sans-serif" font-size="34" fill="#b56b90">⌘</text>
 
   <text x="125" y="60" font-family="Arial,sans-serif"
-        font-size="29" font-weight="700" fill="#652b45">
-    BuildTrack
-  </text>
+        font-size="29" font-weight="700" fill="#652b45">BuildTrack</text>
 
   <text x="125" y="98" font-family="Arial,sans-serif"
         font-size="20" fill="#45343c">
@@ -27,19 +23,28 @@
     Angular · TypeScript · Java · Spring Boot · MySQL
   </text>
 
-  <text x="36" y="181" font-family="Arial,sans-serif"
-        font-size="17" font-weight="700" fill="#b56b90">
-    Frontend Repository ↗
-  </text>
+  <a xlink:href="https://github.com/tasneim20/BuildTrakProject"
+     target="_blank">
+    <text x="36" y="181" font-family="Arial,sans-serif"
+          font-size="17" font-weight="700" fill="#b56b90">
+      Frontend ↗
+    </text>
+  </a>
 
-  <text x="300" y="181" font-family="Arial,sans-serif"
-        font-size="17" font-weight="700" fill="#b56b90">
-    Backend Repository ↗
-  </text>
+  <a xlink:href="https://github.com/tasneim20/BuildTrakBakEnd"
+     target="_blank">
+    <text x="300" y="181" font-family="Arial,sans-serif"
+          font-size="17" font-weight="700" fill="#b56b90">
+      Backend ↗
+    </text>
+  </a>
 
-  <text x="600" y="181" font-family="Arial,sans-serif"
-        font-size="17" font-weight="700" fill="#b56b90">
-    Figma Design ↗
-  </text>
+  <a xlink:href="https://www.figma.com/design/Oh7V2t9lpY34H6BDLT0nfA/BuildTrack?node-id=0-1&amp;t=kGCkb5EM2O5mh63R-1"
+     target="_blank">
+    <text x="600" y="181" font-family="Arial,sans-serif"
+          font-size="17" font-weight="700" fill="#b56b90">
+      Figma Design ↗
+    </text>
+  </a>
 
 </svg>
