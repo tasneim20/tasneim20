@@ -1,1 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300"><defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff9fc"/><stop offset="1" stop-color="#f8e5ed"/></linearGradient></defs><rect width="1000" height="300" rx="28" fill="url(#bg)"/><path d="M0 0 Q150 140 320 0" fill="#f3d4e2" opacity=".7"/><path d="M1000 300 Q820 130 700 300" fill="#efcadb" opacity=".6"/><text x="500" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-size="52" font-weight="700" fill="#6f2947">Tasneem Khlifat</text><text x="500" y="165" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#8b4964">Computer Engineer · Software Developer · UI/UX Designer</text><text x="500" y="214" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#a45f7d">Creating clean, thoughtful, and user-centered digital experiences.</text><rect x="438" y="235" width="124" height="5" rx="2.5" fill="#d98cae"/></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="900" height="220" viewBox="0 0 900 220">
+
+  <rect x="2" y="2" width="896" height="216" rx="24"
+        fill="#fffafd" stroke="#f0d5e2" stroke-width="2"/>
+
+  <circle cx="70" cy="65" r="36" fill="#f9e8f0"/>
+
+  <text x="70" y="77" text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="34"
+        fill="#b56b90">⌘</text>
+
+  <text x="125" y="60" font-family="Arial,sans-serif"
+        font-size="29" font-weight="700" fill="#652b45">
+    BuildTrack
+  </text>
+
+  <text x="125" y="98" font-family="Arial,sans-serif"
+        font-size="20" fill="#45343c">
+    Construction management focused on project workflows and UI.
+  </text>
+
+  <text x="125" y="137" font-family="Arial,sans-serif"
+        font-size="17" fill="#91677b">
+    Angular · TypeScript · Java · Spring Boot · MySQL
+  </text>
+
+  <text x="36" y="181" font-family="Arial,sans-serif"
+        font-size="17" font-weight="700" fill="#b56b90">
+    Frontend Repository ↗
+  </text>
+
+  <text x="300" y="181" font-family="Arial,sans-serif"
+        font-size="17" font-weight="700" fill="#b56b90">
+    Backend Repository ↗
+  </text>
+
+  <text x="600" y="181" font-family="Arial,sans-serif"
+        font-size="17" font-weight="700" fill="#b56b90">
+    Figma Design ↗
+  </text>
+
+</svg>
