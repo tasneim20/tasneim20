@@ -37,7 +37,13 @@ Python · Power BI · Excel
 ## Selected Projects
 
 <div align="center">
+<br/>
 
+<a href="https://www.figma.com/design/AnF4nBCvHL620P2svQztqZ/TERHAL?node-id=0-1&t=t72OOt316RYj1iWH-1">
+  <img src="tasneim_profile_assets/terhal.svg"
+       width="100%"
+       alt="Terhal project card"/>
+</a>
 <a href="https://baity-project-jkrsde0fm-tasneim20s-projects.vercel.app">
 <img src="tasneim_profile_assets/baity.svg" width="100%" alt="Baity project card"/>
 </a>
