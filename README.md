@@ -3,7 +3,7 @@
 
 <img src="tasneim_profile_assets/banner.svg" width="100%" alt="Tasneem Khlifat portfolio banner"/>
 
-<a href="mailto:tkhli896@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/tasneim-khlifat">LinkedIn</a> · <a href="https://github.com/tasneim20">GitHub</a>
+<a href="https://tasneim20.github.io">Portfolio</a> · <a href="mailto:tkhli896@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/tasneim-khlifat">LinkedIn</a> · <a href="https://github.com/tasneim20">GitHub</a>
 
 </div>
 
@@ -44,9 +44,24 @@ Python · Power BI · Excel
        width="100%"
        alt="Terhal project card"/>
 </a>
-<a href="https://baity-project-jkrsde0fm-tasneim20s-projects.vercel.app">
+
+<p>
+<a href="https://www.figma.com/design/AnF4nBCvHL620P2svQztqZ/TERHAL?node-id=0-1&t=t72OOt316RYj1iWH-1">Figma Design ↗</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/tasneim20/TERHAL">Repository ↗</a>
+</p>
+
+<br/>
+
+<a href="https://baity-project.vercel.app">
 <img src="tasneim_profile_assets/baity.svg" width="100%" alt="Baity project card"/>
 </a>
+
+<p>
+<a href="https://baity-project.vercel.app">Live Site ↗</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/tasneim20/baity-project">Repository ↗</a>
+</p>
 
 <br/>
 
@@ -55,7 +70,7 @@ Python · Power BI · Excel
 <p>
 <a href="https://github.com/tasneim20/BuildTrakProject">Frontend Repository ↗</a>
 &nbsp; · &nbsp;
-<a href="https://github.com/tasneim20/BuildTrakBakEnd">Backend Repository ↗</a>
+<a href="https://github.com/tasneim20/BuildTrackBackEnd">Backend Repository ↗</a>
 &nbsp; · &nbsp;
 <a href="https://www.figma.com/design/Oh7V2t9lpY34H6BDLT0nfA/BuildTrack?node-id=0-1&t=kGCkb5EM2O5mh63R-1">Figma Design ↗</a>
 </p>
@@ -78,7 +93,7 @@ Python · Power BI · Excel
 
 Open to opportunities, collaborations, and interesting ideas.
 
-<a href="mailto:tkhli896@gmail.com">Email Me</a> · <a href="https://www.linkedin.com/in/tasneim-khlifat">LinkedIn</a> · <a href="https://github.com/tasneim20">GitHub</a>
+<a href="https://tasneim20.github.io">Portfolio</a> · <a href="mailto:tkhli896@gmail.com">Email Me</a> · <a href="https://www.linkedin.com/in/tasneim-khlifat">LinkedIn</a> · <a href="https://github.com/tasneim20">GitHub</a>
 
 <sub>Designing · Developing · Learning</sub>
 
