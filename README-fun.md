@@ -1,67 +1,90 @@
 <div align="center">
 
+<img src="tasneim_profile_assets/banner-fun.svg" width="100%" alt="Tasneem Khlifat banner"/>
+
 <a href="mailto:tkhli896@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/tasneim-khlifat">LinkedIn</a> · <a href="https://github.com/tasneim20">GitHub</a>
 
 </div>
 
 ---
 
-## About
+```console
+$ whoami
+computer engineer, allegedly
 
-Computer Engineer. I write code, it runs, and neither of us asks too many questions.
+$ cat plan.md
+cat: plan.md: No such file or directory
 
-My process is simple: start building, figure out the plan somewhere around the third refactor, and keep whatever still works by the end. I don't plan much upfront because the plan never survives contact with the actual project anyway.
+$ npm run dev
+✔ compiled successfully
+⚠ 1 warning you will ignore for eight months
+```
 
 ---
 
-## How I Work
+## About
 
-Commit history reads like a conversation with myself: `fix`, `fix again`, `revert`, `actually fix`. The folder structure started organized. It did not stay that way.
+I don't design the architecture. I find out what it is around the third refactor.
 
-I test by opening the app and clicking things. The automated tests exist — I wrote them, they were good, and then the requirements changed and now they're commented out at the bottom of the file.
+Code goes in, something comes out, and we agree not to discuss the middle part. The plan never survives the project anyway — so I skip straight to the part where it doesn't.
 
-I have never once read the documentation before starting. I read it after, as a form of closure.
+---
+
+```console
+$ git log --oneline -7
+9f26b05  fix
+c8983be  fix again
+4b7af8d  revert
+577a183  actually fix
+8b97599  why
+985d6f9  ok it works
+f8ac4a2  do not touch this file
+```
 
 ---
 
 ## Technologies
 
-**Frontend**  
-Angular · React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS  
-<sub>All of them. In roughly the same project. I'll decide later.</sub>
-
-**Backend**  
-Java · Spring Boot · Node.js · Express.js  
-<sub>One endpoint, several layers, nobody is completely sure which one is doing the work.</sub>
-
-**Database**  
-MySQL · Supabase  
-<sub>And a local JSON file that was supposed to be temporary in 2023.</sub>
-
-**Design & Testing**  
-Figma · UI/UX · Manual Testing · Selenium · Appium · Postman  
-<sub>The Figma file has forty-something frames. Most of them are still called Frame 12.</sub>
-
-**Data Analytics**  
-Python · Power BI · Excel  
-<sub>Mostly Excel. The pivot table is load-bearing.</sub>
+| Stack | What actually happens |
+|---|---|
+| **Angular · React · Next.js** | Picked all three. Will commit to one eventually. |
+| **TypeScript** | Beautiful type system. Also `@ts-ignore`, twice. |
+| **Tailwind CSS** | And 600 lines of custom CSS fighting it. |
+| **Java · Spring Boot** | Eleven layers. One of them works. We don't know which. |
+| **Node.js · Express** | For when Spring Boot feels like a commitment. |
+| **MySQL · Supabase** | Plus a `data.json` that was temporary in 2023. |
+| **Figma · UI/UX** | 40+ frames. Most still named `Frame 12`. |
+| **Selenium · Appium · Postman** | Tests written. Tests good. Tests commented out. |
+| **Python · Power BI · Excel** | Mostly Excel. The pivot table is load-bearing. |
 
 ---
 
 ## Selected Projects
 
-**Terhal** — a travel app, designed down to the last spacing value. It has never been built. It does not need to be built. It is complete as it is.  
-[Figma ↗](https://www.figma.com/design/AnF4nBCvHL620P2svQztqZ/TERHAL?node-id=0-1&t=t72OOt316RYj1iWH-1)
+**Terhal** — travel app, designed to the last pixel, never built. It's finished. It doesn't need code. Let it rest.
+<br/>[Figma ↗](https://www.figma.com/design/AnF4nBCvHL620P2svQztqZ/TERHAL?node-id=0-1&t=t72OOt316RYj1iWH-1)
 
-**Baity** — deployed and live. Yes, the URL has a random string in the middle of it. I'm not changing it.  
-[Live ↗](https://baity-project-jkrsde0fm-tasneim20s-projects.vercel.app)
+**Baity** — live, on the real internet. The URL has a random string in it. Staying that way.
+<br/>[Live site ↗](https://baity-project-jkrsde0fm-tasneim20s-projects.vercel.app)
 
-**BuildTrack** — large enough to need two repositories. The backend one is spelled `BuildTrakBakEnd` and renaming it now would be rewriting history.  
-[Frontend ↗](https://github.com/tasneim20/BuildTrakProject) · [Backend ↗](https://github.com/tasneim20/BuildTrakBakEnd) · [Figma ↗](https://www.figma.com/design/Oh7V2t9lpY34H6BDLT0nfA/BuildTrack?node-id=0-1&t=kGCkb5EM2O5mh63R-1)
+**BuildTrack** — two repositories. The backend is spelled `BuildTrakBakEnd`. That's canon now.
+<br/>[Frontend ↗](https://github.com/tasneim20/BuildTrakProject) · [Backend ↗](https://github.com/tasneim20/BuildTrakBakEnd) · [Figma ↗](https://www.figma.com/design/Oh7V2t9lpY34H6BDLT0nfA/BuildTrack?node-id=0-1&t=kGCkb5EM2O5mh63R-1)
 
-**E-commerce backend** — it has endpoints. A healthy number of them return what they're supposed to.
+**E-commerce backend** — it has endpoints. An encouraging number return the right thing.
 
-**Quality assurance project** — I'm good at finding bugs. Usually mine. Usually around 2 AM.
+**QA project** — I'm excellent at finding bugs. Mine. At 2 AM.
+
+---
+
+```console
+$ cloc --me
+Lines written .................... 48,291
+Lines understood ...................  302
+Stack Overflow tabs ................   23
+console.log() left in production ...  yes
+Bugs fixed ..........................   7
+Bugs introduced while fixing ........  19
+```
 
 ---
 
