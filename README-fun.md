@@ -6,11 +6,7 @@
 
 `main` branch · pushed at 3 AM · zero reviews · ✨ VIBES ONLY ✨
 
-[![Build](https://img.shields.io/badge/build-probably_fine-yellow)](#)
-[![Tests](https://img.shields.io/badge/tests-skipped_on_purpose-red)](#)
-[![Code Style](https://img.shields.io/badge/code_style-whatever_works-ff69b4)](#)
-[![Semicolons](https://img.shields.io/badge/semicolons-optional-blueviolet)](#)
-[![Figma](https://img.shields.io/badge/figma-47_unnamed_frames-orange)](#)
+![Build](https://img.shields.io/badge/build-probably_fine-yellow) ![Tests](https://img.shields.io/badge/tests-skipped_on_purpose-red) ![Code Style](https://img.shields.io/badge/code_style-whatever_works-ff69b4) ![Semicolons](https://img.shields.io/badge/semicolons-optional-blueviolet) ![Figma](https://img.shields.io/badge/figma-47_unnamed_frames-orange)
 
 ### 🌐 [PORTFOLIO](https://tasneim20.github.io) · 📧 [EMAIL](mailto:tkhli896@gmail.com) · 💼 [LINKEDIN](https://www.linkedin.com/in/tasneim-khlifat) · 🐙 [GITHUB](https://github.com/tasneim20)
 
