@@ -1,108 +1,80 @@
 <div align="center">
 
-# 🚨 TASNEEM.EXE — UNHINGED EDITION 🚨
-
-### ⚠️ WARNING: NO TESTS WERE WRITTEN IN THE MAKING OF THIS README ⚠️
-
-`main` branch · pushed at 3 AM · zero reviews · ✨ VIBES ONLY ✨
-
-[![Build](https://img.shields.io/badge/build-probably_fine-yellow)](#)
-[![Tests](https://img.shields.io/badge/tests-skipped_on_purpose-red)](#)
-[![Code Style](https://img.shields.io/badge/code_style-whatever_works-ff69b4)](#)
-[![Semicolons](https://img.shields.io/badge/semicolons-optional-blueviolet)](#)
-[![Figma](https://img.shields.io/badge/figma-47_unnamed_frames-orange)](#)
+<a href="mailto:tkhli896@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/tasneim-khlifat">LinkedIn</a> · <a href="https://github.com/tasneim20">GitHub</a>
 
 </div>
 
 ---
 
-## 🔥 WHO DIS
+## About
 
-Computer Engineer?? Nah. **CODE GREMLIN.** 🧌
+Computer Engineer. I write code, it runs, and neither of us asks too many questions.
 
-I don't "transform ideas into functional applications through clean code." I open VS Code, I start typing, and we find out together what happens. 🎲
-
-- 📦 My commit messages: `fix`, `fix2`, `final fix`, `ok now final`, `pls work`, `FIXED IT 🎉`, `broke it again`
-- 🧪 My testing strategy: it opened on my laptop, SHIP IT 🚢
-- 🎨 My design process: I move the div 1px left. Then 1px right. For 4 hours. **ART.** 🖼️
-- 📚 "Continuous learning"? I continuously learn that I should have read the docs FIRST. 😌
-- 🗂️ Folder structure? Everything is in `/src/components/stuff/new/final/untitled-folder-2`. Don't ask. 🙃
-
-> "It works, I don't know why. It stopped working, I don't know why either."
-> — me, every single Tuesday 📅
+My process is simple: start building, figure out the plan somewhere around the third refactor, and keep whatever still works by the end. I don't plan much upfront because the plan never survives contact with the actual project anyway.
 
 ---
 
-## 🛠️ TECH STACK (ALL OF THEM, AT ONCE, IN ONE PROJECT)
+## How I Work
 
-**FRONTEND** 💅
-`Angular` + `React` + `Next.js` in the SAME repo because WHY CHOOSE 🤯
-`TypeScript` (then `// @ts-ignore` everywhere) · `Tailwind` (and 600 lines of custom CSS fighting it) 🥊
+Commit history reads like a conversation with myself: `fix`, `fix again`, `revert`, `actually fix`. The folder structure started organized. It did not stay that way.
 
-**BACKEND** 🍝
-`Java` · `Spring Boot` · `Node.js` · `Express` — one endpoint, 11 layers of abstraction, nobody knows which one actually runs 🧅
+I test by opening the app and clicking things. The automated tests exist — I wrote them, they were good, and then the requirements changed and now they're commented out at the bottom of the file.
 
-**DATABASE** 💾
-`MySQL` · `Supabase` · and also that one `.json` file I swore was temporary in 2023 📄
-
-**DESIGN & TESTING** 🎭
-`Figma` (47 unnamed frames, all called `Frame 12`) 🖼️
-`Selenium` · `Appium` · `Postman` — the automated tests exist. They're skipped. They've BEEN skipped. ⏭️
-
-**DATA ANALYTICS** 📊
-`Python` · `Power BI` · `Excel` — mostly Excel. The pivot table is doing load-bearing work for the entire operation. 🏗️
+I have never once read the documentation before starting. I read it after, as a form of closure.
 
 ---
 
-## 🏆 SELECTED PROJECTS (SELECTED BY ME, FOR ME, 10/10 NO BIAS)
+## Technologies
 
-### 🧳 TERHAL — BEST APP EVER MADE, PERIOD 🐐
-Travel app. Revolutionary. Genre-defining. Will be studied in universities. 🎓
-Status: lives in Figma. Forever. Beautifully. 💐
-[Behold the masterpiece ↗](https://www.figma.com/design/AnF4nBCvHL620P2svQztqZ/TERHAL?node-id=0-1&t=t72OOt316RYj1iWH-1)
+**Frontend**  
+Angular · React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS  
+<sub>All of them. In roughly the same project. I'll decide later.</sub>
 
-### 🏠 BAITY — DEPLOYED!!! ON VERCEL!!! ON THE ACTUAL INTERNET!!! 🌍
-Yes that URL has 47 random characters in it. Yes I'm keeping it. It's CHARACTER. ✨
-[Click it, it's live, I'm so serious ↗](https://baity-project-jkrsde0fm-tasneim20s-projects.vercel.app)
+**Backend**  
+Java · Spring Boot · Node.js · Express.js  
+<sub>One endpoint, several layers, nobody is completely sure which one is doing the work.</sub>
 
-### 🏗️ BUILDTRACK — SO BIG IT NEEDED TWO REPOS 😤
-Frontend repo. Backend repo. Figma file. A legacy. An EMPIRE. 👑
+**Database**  
+MySQL · Supabase  
+<sub>And a local JSON file that was supposed to be temporary in 2023.</sub>
+
+**Design & Testing**  
+Figma · UI/UX · Manual Testing · Selenium · Appium · Postman  
+<sub>The Figma file has forty-something frames. Most of them are still called Frame 12.</sub>
+
+**Data Analytics**  
+Python · Power BI · Excel  
+<sub>Mostly Excel. The pivot table is load-bearing.</sub>
+
+---
+
+## Selected Projects
+
+**Terhal** — a travel app, designed down to the last spacing value. It has never been built. It does not need to be built. It is complete as it is.  
+[Figma ↗](https://www.figma.com/design/AnF4nBCvHL620P2svQztqZ/TERHAL?node-id=0-1&t=t72OOt316RYj1iWH-1)
+
+**Baity** — deployed and live. Yes, the URL has a random string in the middle of it. I'm not changing it.  
+[Live ↗](https://baity-project-jkrsde0fm-tasneim20s-projects.vercel.app)
+
+**BuildTrack** — large enough to need two repositories. The backend one is spelled `BuildTrakBakEnd` and renaming it now would be rewriting history.  
 [Frontend ↗](https://github.com/tasneim20/BuildTrakProject) · [Backend ↗](https://github.com/tasneim20/BuildTrakBakEnd) · [Figma ↗](https://www.figma.com/design/Oh7V2t9lpY34H6BDLT0nfA/BuildTrack?node-id=0-1&t=kGCkb5EM2O5mh63R-1)
-> the backend repo is named `BuildTrakBakEnd` and I will NOT be renaming it. it's canon now. 📜
 
-### 🛒 E-COMMERCE BACKEND — IT HAS ENDPOINTS 🎯
-Some of them even return the right thing!! 🎰
+**E-commerce backend** — it has endpoints. A healthy number of them return what they're supposed to.
 
-### 🐛 QA PROJECT — I FIND BUGS 🔍
-Mostly mine. Mostly at 2 AM. Mostly by accident. 💀
+**Quality assurance project** — I'm good at finding bugs. Usually mine. Usually around 2 AM.
 
 ---
-
-## 📈 TOTALLY REAL STATS
-
-```
-Lines of code written ......... 48,291 🧑‍💻
-Lines of code understood ...... 302 🤏
-Stack Overflow tabs open ...... 23 (minimum) 🗂️
-console.log() in production ... YES 🖨️
-Bugs fixed .................... 7 🔧
-Bugs created while fixing ..... 19 🐜
-Coffee → code conversion ...... 94% efficient ☕
-```
 
 <div align="center">
 
----
+## Let's Connect
 
-## 📣 LET'S CONNECT (PLEASE, I'M SO LOUD)
+Open to opportunities, collaborations, and ideas that sound reasonable at the time.
 
-Open to opportunities, collaborations, interesting ideas, chaotic ideas, terrible ideas 🤝
-and anyone who can explain CSS flexbox to me ONE more time 🙏
+<a href="mailto:tkhli896@gmail.com">Email Me</a> · <a href="https://www.linkedin.com/in/tasneim-khlifat">LinkedIn</a> · <a href="https://github.com/tasneim20">GitHub</a>
 
-[📧 EMAIL ME](mailto:tkhli896@gmail.com) · [💼 LINKEDIN](https://www.linkedin.com/in/tasneim-khlifat) · [🐙 GITHUB](https://github.com/tasneim20)
+<sub>Building · Breaking · Committing Anyway</sub>
 
-<sub>🚀 Shipping · 💥 Breaking · 🙈 Pretending It Was Intentional</sub>
-
-<sub><i>(the real, calm, actually-professional version lives in <a href="README.md">README.md</a> 🤫)</i></sub>
+<sub><i>(the serious version is in <a href="README.md">README.md</a>)</i></sub>
 
 </div>
